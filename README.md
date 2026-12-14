@@ -260,5 +260,5 @@ License: [To Be Decided]
 <p align="center">
   <b>RouteIQ — Making API Traffic Smarter, Systems Stronger.</b>
   <br>
-  Built with ❤️ by the RouteIQ Team.
+  Built with Passion by the RouteIQ Team.
 </p>
